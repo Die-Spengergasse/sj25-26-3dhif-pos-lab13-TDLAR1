@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE83AD6D-D810-4C75-B8CE-4DEED5F76101}|TestProject1\\TestProject1.csproj|c:\\users\\taimz\\onedrive - htl spengergasse\\3dhif\\pos\\lab 13 - json\\testproject1\\busnetztests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE83AD6D-D810-4C75-B8CE-4DEED5F76101}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\busnetztests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A532FB-9CF1-4ABF-9A2A-ADD94931936C}|Lab 13 - JSON\\Lab 13 - JSON.csproj|c:\\users\\taimz\\onedrive - htl spengergasse\\3dhif\\pos\\lab 13 - json\\lab 13 - json\\busnetz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A532FB-9CF1-4ABF-9A2A-ADD94931936C}|Lab 13 - JSON\\Lab 13 - JSON.csproj|solutionrelative:lab 13 - json\\busnetz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A532FB-9CF1-4ABF-9A2A-ADD94931936C}|Lab 13 - JSON\\Lab 13 - JSON.csproj|c:\\users\\taimz\\onedrive - htl spengergasse\\3dhif\\pos\\lab 13 - json\\lab 13 - json\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A532FB-9CF1-4ABF-9A2A-ADD94931936C}|Lab 13 - JSON\\Lab 13 - JSON.csproj|solutionrelative:lab 13 - json\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A532FB-9CF1-4ABF-9A2A-ADD94931936C}|Lab 13 - JSON\\Lab 13 - JSON.csproj|c:\\users\\taimz\\onedrive - htl spengergasse\\3dhif\\pos\\lab 13 - json\\lab 13 - json\\buslinie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A532FB-9CF1-4ABF-9A2A-ADD94931936C}|Lab 13 - JSON\\Lab 13 - JSON.csproj|solutionrelative:lab 13 - json\\buslinie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96A532FB-9CF1-4ABF-9A2A-ADD94931936C}|Lab 13 - JSON\\Lab 13 - JSON.csproj|c:\\users\\taimz\\onedrive - htl spengergasse\\3dhif\\pos\\lab 13 - json\\lab 13 - json\\haltestelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96A532FB-9CF1-4ABF-9A2A-ADD94931936C}|Lab 13 - JSON\\Lab 13 - JSON.csproj|solutionrelative:lab 13 - json\\haltestelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BusnetzTests.cs",
+              "DocumentMoniker": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\TestProject1\\BusnetzTests.cs",
+              "RelativeDocumentMoniker": "TestProject1\\BusnetzTests.cs",
+              "ToolTip": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\TestProject1\\BusnetzTests.cs",
+              "RelativeToolTip": "TestProject1\\BusnetzTests.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:59:17.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Busnetz.cs",
+              "DocumentMoniker": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\Lab 13 - JSON\\Busnetz.cs",
+              "RelativeDocumentMoniker": "Lab 13 - JSON\\Busnetz.cs",
+              "ToolTip": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\Lab 13 - JSON\\Busnetz.cs",
+              "RelativeToolTip": "Lab 13 - JSON\\Busnetz.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:58:23.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Buslinie.cs",
+              "DocumentMoniker": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\Lab 13 - JSON\\Buslinie.cs",
+              "RelativeDocumentMoniker": "Lab 13 - JSON\\Buslinie.cs",
+              "ToolTip": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\Lab 13 - JSON\\Buslinie.cs",
+              "RelativeToolTip": "Lab 13 - JSON\\Buslinie.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:56:57.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Haltestelle.cs",
+              "DocumentMoniker": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\Lab 13 - JSON\\Haltestelle.cs",
+              "RelativeDocumentMoniker": "Lab 13 - JSON\\Haltestelle.cs",
+              "ToolTip": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\Lab 13 - JSON\\Haltestelle.cs",
+              "RelativeToolTip": "Lab 13 - JSON\\Haltestelle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:56:10.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\Lab 13 - JSON\\Program.cs",
+              "RelativeDocumentMoniker": "Lab 13 - JSON\\Program.cs",
+              "ToolTip": "C:\\Users\\taimz\\OneDrive - HTL Spengergasse\\3DHIF\\POS\\Lab 13 - JSON\\Lab 13 - JSON\\Program.cs",
+              "RelativeToolTip": "Lab 13 - JSON\\Program.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:51:09.614Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
